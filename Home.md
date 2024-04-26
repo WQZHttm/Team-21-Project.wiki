@@ -56,13 +56,13 @@ Optimised staffing can prevent employee burnout and ensure a fair distribution o
 
 Future enhancements to this project may include:
 
-Backend:
+#### Backend:
 - Proprietary data: Use proprietary data that competitors have no access to, to gain a data edge over them
 - Custom made ML model: Build proprietary machine learning model to suit business needs
 - Optimising optimisers: Buy licence to use “Gurobi” optimiser as it is renowned to produce the best results in constraint optimisation (such as the one in our project) but has not been tried due to lack of funds
 - Deferred offs feature: Instead of completely separating the weeks to optimise schedule, we can take into account future week’s to defer offs that employees missed in the present week 
 
-Frontend
+#### Frontend:
 
 - Authentication Login: Having users to login before accessing the dashboard can improve application’s data privacy for stakeholders  
 - Save Report Feature: Download feature to save staff schedules, relevant employee information, etc for future reference
