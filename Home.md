@@ -16,7 +16,7 @@ To generate realistic customer head-count data for predictive analysis, we analy
 
 ### Predictive Model Development
 
-This project utilises a decision tree model trained on historical data to predict customer flow in a food court. The model takes in data such as date, day, public holiday, event, Indian reservation and returns the predicted number of customers for different time slots and the overall customer flow for a given day. The service is built using Python, particularly leveraging libraries such as numpy, pandas and scikit-learn. The model is then evaluated using various metrics such as Mean Absolute Error, Mean Squared Error, Root Mean Squared Error, R-squared Score, and Adjusted R-squared.
+This project utilises a decision tree model trained on historical data to predict customer flow in a food court. The model takes in data such as date, day, public holiday, event, Indian reservation and returns the predicted number of customers for different time slots and the overall customer flow for a given day. The service is built using Python, particularly leveraging libraries such as pandas and scikit-learn. The model is then evaluated using various metrics such as Mean Absolute Error, Mean Squared Error, Root Mean Squared Error, R-squared Score, and Adjusted R-squared.
 
 ### Mathematical Model Development (Scheduling theory)
 
