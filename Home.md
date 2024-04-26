@@ -24,7 +24,7 @@ This project utilises a decision tree model trained on historical data to predic
 - Mathematical formulation: Formulate an integer program in accordance to above visualisation
 - Implement scheduling algorithm: Implement scheduling algorithm in python and using ortools by Google Cloud. The algorithm takes in the prediction for the week by above predictive model and use it to solve scheduling problem for kitchen, Full-time service & Part-timers and dishwashers based on formulation above before combining them to form a complete schedule for the week
 
-### Dashboard
+## Dashboard
 
 Our dashboard is designed to be simple and easy for you to use, while still providing you relevant information.
 
